@@ -1,4 +1,4 @@
-                         ----------------------
+----------------------
                              HAProxy how-to
                          ----------------------
                                version 1.7
@@ -255,6 +255,8 @@ method is highly recommended and more accurate. There are several possible use
 cases.
 
 # To transmit the DeviceAtlas data downstream to the target application
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Furbanairship%2Fhaproxy.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Furbanairship%2Fhaproxy?ref=badge_shield)
+
 
 All HTTP headers via the sample / fetch
 
@@ -431,7 +433,7 @@ There is some documentation in the doc/ directory :
       syntax (keywords, units). It also describes the log and stats format. It
       is normally always up to date. If you see that something is missing from
       it, please report it as this is a bug. Please note that this file is
-      huge and that it's generally more convenient to review Cyril Bonté's
+      huge and that it's generally more convenient to review Cyril BontÃ©'s
       HTML translation online here :
 
            http://cbonte.github.io/haproxy-dconv/configuration-1.6.html
@@ -490,3 +492,6 @@ Please carefully read the CONTRIBUTING file that comes with the sources. It is
 mandatory.
 
 -- end
+
+
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Furbanairship%2Fhaproxy.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Furbanairship%2Fhaproxy?ref=badge_large)
